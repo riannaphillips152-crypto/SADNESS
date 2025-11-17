@@ -1,0 +1,47 @@
+/* Basic body styling to remove margins and hide overflow */
+body { 
+    margin: 0; 
+    overflow: hidden; 
+    background-color: #1a1a1a; /* Dark background - will be overridden by p5.js but good fallback */
+    font-family: sans-serif; /* Global font for text elements */
+}
+
+/* Ensure the canvas is a block element to avoid extra space below it */
+canvas { 
+    display: block; 
+}
+
+/* Styling for the emotion title overlay */
+#emotion-title {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: #FFFFFF; /* White text for contrast */
+    font-size: 28px; /* Slightly larger title */
+    z-index: 10; /* Ensures it's above the canvas */
+    font-weight: bold;
+}
+
+/* Styling for the interactive instructions textbox */
+#interaction-instructions {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    width: 300px; /* Fixed width for readability */
+    padding: 15px;
+    background-color: rgba(0, 0, 0, 0.7); /* Semi-transparent dark background */
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Subtle white border */
+    border-radius: 8px; /* Rounded corners */
+    color: #FFFFFF; /* White text for instructions */
+    font-size: 14px;
+    line-height: 1.5; /* Good line spacing */
+    z-index: 10;
+}
+
+#interaction-instructions p {
+    margin: 0 0 8px 0; /* Some spacing between paragraphs */
+}
+
+#interaction-instructions p:last-child {
+    margin-bottom: 0; /* No margin on the last paragraph */
+}
